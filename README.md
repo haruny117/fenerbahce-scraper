@@ -89,7 +89,3 @@ python fb_excel_export.py        # export → fenerbahce_istatistik.xlsx
 ```
 
 > **Note:** Sofascore has no official public API and its endpoints may change over time. All data belongs to Sofascore and is used here for educational and personal analysis purposes only.
-
----
-
-**Harun Yılmaz**, İşletme / Business Administration, İstanbul Üniversitesi
