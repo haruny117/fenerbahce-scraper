@@ -1,0 +1,12 @@
+# Sanal ortam
+venv/
+.venv/
+
+# Scraper'ın ham JSON cache'i (script çalışınca yeniden oluşur)
+cache/
+
+# Python geçici dosyaları
+__pycache__/
+
+# Excel açıkken oluşan kilit dosyaları
+~$*.xlsx
